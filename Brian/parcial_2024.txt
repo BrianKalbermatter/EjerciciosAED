@@ -1,0 +1,57 @@
+Algoritmos y Estructuras de datos — Primer examen parcial 2024
+Apellido y Nombre: ……………………………………………………………..……..
+Comisión: ..................................
+
+Solo ejercicio de secuencia - no es el único tipo de ejercicio que tendrán en el parcial.
+Es una referencia de la complejidad de parcial en el tema secuencia y subsecuencias.
+
+Ejercicio 1)
+La provincia del Chaco atendió la problemática de animales abandonados en las calles
+con la campaña "Adopta un compañero". Como parte de esta gestión, solicitó a la UTN,
+FRRe una solución tecnológica para llevar registro de cuáles animales han sido adoptados.
+
+Se cuenta con dos secuencias de caracteres. Una secuencia con todos los animales que la
+provincia ha rescatado y otra con los datos de las adopciones. Con las siguientes
+estructuras:
+
+RESCATADOS:
+id_mascTipo_animalSexoEdadNombre#id_albergue_asignado
+
+Ejemplo:
+01CM010Huesos#25603FM030Michi#230516345…*
+
+Descripción de los datos:
+- id_masc: 2 caracteres
+- Tipo animal: 1 carácter — C (caninos), F (felinos)
+- Sexo: 1 carácter — H, M
+- Edad: 3 caracteres (en meses)
+- Nombre: cantidad indefinida de caracteres, finaliza con #
+- id_albergue: 3 caracteres
+La secuencia finaliza con *
+
+ADOPCIONES:
+id_mascFecha_adopcionDirección%Nro_telefono
+
+Ejemplo:
+01240307EvergreenTerrace742%3624112233…*
+
+Descripción de los datos:
+- id_masc: 2 caracteres
+- fecha adopción: 6 caracteres (aammdd)
+- dirección: cantidad indefinida de caracteres, finaliza con %
+- nro teléfono: 10 caracteres
+La secuencia finaliza con *.
+
+Pueden existir mascotas rescatadas que no fueron adoptadas, con lo cual no aparecerán
+en la secuencia de adopciones.
+
+Se pide:
+1) Generar una salida que contenga únicamente los perros (caninos) que han sido
+   adoptados. Se desea saber: sexo, edad, nombre, teléfono del adoptante. Separar las
+   adopciones en la salida con el signo $.
+   Ejemplo Salida: M01Huesos#3624112233$
+
+2) Generar una secuencia de enteros, con todos los id_masc de las mascotas no
+   adoptadas, cada ventana es un id (entero de dos dígitos).
+
+3) Informar porcentaje de gatos y perros no adoptados sobre el total de no adoptados.

@@ -1,0 +1,43 @@
+Algoritmos y Estructuras de datos — Primer examen parcial 2025
+Apellido y Nombre: ……………………………………………………………..……..
+Comisión: ..................................
+
+Solo ejercicio de secuencia - no es el único tipo de ejercicio que tendrán en el parcial.
+Es una referencia de la complejidad de parcial en el tema secuencia y subsecuencias.
+
+Ejercicio 1)
+La FIFA desea analizar la participación de los jugadores por equipo en el Mundial de
+Clubes. Para ello cuenta con dos secuencias de caracteres:
+
+SECUENCIA_JUGADORES:
+Confederación-NombreEquipo-NombreJugador*Edad(2)NroJugador(2)#NombreJugador*Edad(2)NroJugador(2)#...%NombreEquipo-NombreJugador*….$Confederación-..
+
+- El guión "-" separa Confederaciones y nombre del equipo.
+- El nombre del jugador termina con "*".
+- Confederación finaliza con "$".
+- Equipo finaliza con "%".
+- Jugador termina con "#".
+- Por cada confederación existen varios equipos y por cada equipo existen varios jugadores.
+
+Ejemplo secuencia jugadores:
+UEFA-Real Madrid-Luka Modric*3801#Vinicius Jr*2402#Jude Bellingham*2103#%Manchester City-Kevin De Bruyne*3304#Erling Haaland*2405#Phil Foden*2306#%$CONMEBOL-Fluminense-Germán Cano*3607#André Trindade*2208#%Boca Juniors-Edinson Cavani*3709#Luis Advíncula*3410#%$*
+
+SECUENCIA_ESTADISTICAS:
+Goles(2 caracteres) Asistencias(2 caracteres) MinutosJugados(4 caracteres) TarjetasAmarillas(1 carácter) TarjetasRojas(1 carácter) #...
+
+Ejemplo:
+0101027000#0403031210#0201024500#0501030010#0600028001#*
+
+Se pide:
+1) Generar una secuencia de salida con los Equipos (al final del nombre poner un "/")
+   y sus Jugadores que hayan tenido al menos un gol y una asistencia, separando los
+   jugadores con "_" y los equipos con "%".
+   (Suponer que sí o sí todos los equipos tienen al menos un jugador que cumple la
+   condición.)
+   Formato:
+   NombreEquipo/NombreJugador_..._NombreJugador_%NombreEquipo/NombreJugador_..._%*
+
+2) Informar por pantalla el promedio de edad de los jugadores por cada equipo.
+   Ej: (Real Madrid 23,4)
+
+3) Informar cuántos jugadores tuvieron más de tres amarillas por confederación.

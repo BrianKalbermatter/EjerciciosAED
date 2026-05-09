@@ -1,0 +1,20 @@
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java / build
+*.class
+target/
+build/
+out/
+bin/
+
+# Logs
+*.log
